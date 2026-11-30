@@ -1,0 +1,10 @@
+# Comandos utilizados
+
+mkdir -p topico-03/atividade-individual/site  -> cria a estrutura de pastas
+touch comandos.txt publicacao.md ...          -> cria os ficheiros de documentacao
+cat > site/index.html                         -> cria a pagina web
+sudo apachectl start                          -> arranca o servidor Apache
+sudo cp site/index.html /Library/WebServer/Documents/index.html -> publica a pagina
+curl http://localhost                         -> valida que o servico responde
+curl -I http://localhost                      -> mostra os cabecalhos HTTP da resposta
+git add . / git commit / git push             -> envia o trabalho para o GitHub
