@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Topico 3 - Publicacao Web</title>
+</head>
+<body>
+  <h1>Servico Web em Linux</h1>
+  <p><strong>Modulo:</strong> Linux, Seguranca e Cloud</p>
+  <p><strong>Topico:</strong> 3 - Publicacao de servicos web</p>
+  <p>Esta pagina foi criada e publicada com Apache como atividade pratica do topico 3.</p>
+  <h2>O que aprendi</h2>
+  <ul>
+    <li>Criar uma pagina HTML simples</li>
+    <li>Publicar conteudo com um servidor web</li>
+    <li>Validar a publicacao com curl e navegador</li>
+  </ul>
+</body>
+</html>
